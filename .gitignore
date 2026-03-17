@@ -1,0 +1,21 @@
+# Large model files (exceed GitHub 100MB limit; see app/FastVLM or README for download)
+app/FastVLM/model/model.safetensors
+app/FastVLM/model/fastvithd.mlpackage/Data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# IDE / OS
+.DS_Store
+*.xcuserstate
+xcuserdata/
+
+# Env
+.env
+.venv/
+venv/
